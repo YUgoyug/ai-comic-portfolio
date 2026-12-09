@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="序格放映室，独立 AI 漫剧作品集。">
+  <meta name="theme-color" content="#f9f8f6">
+  <title>序格放映室 · AI 漫剧作品集</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./works.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#works">跳到作品</a>
+  <header class="shell site-header">
+    <a class="brand" href="#top" aria-label="序格放映室首页"><span class="mark" aria-hidden="true"></span><span>序格放映室 <small>FRAME SEQUENCE</small></span></a>
+    <nav aria-label="主导航"><a href="#works">作品</a><a href="#about">关于</a></nav>
+    <a class="pill solid header-action" href="#works">浏览作品</a>
+  </header>
+
+  <main id="top">
+    <section class="hero shell" aria-label="主推作品">
+      <div class="hero-stage">
+        <img id="hero-image" class="hero-image" src="./assets/signal.webp" alt="" fetchpriority="high">
+        <div class="scrim"></div>
+        <div class="hero-content" aria-live="polite">
+          <p class="kicker hero-kicker"><span></span> AI 漫剧作品集 <b></b> 主推作品</p>
+          <h1 id="hero-title">零号信号</h1>
+          <p class="film-name" id="hero-name" lang="en">SIGNAL ZERO</p>
+          <p class="hero-description" id="hero-description">当整座城市的信号同时消失，只有她听见了来自未来的回音。</p>
+          <button class="pill light" id="hero-open" type="button"><span class="aperture" aria-hidden="true"></span> 查看作品</button>
+        </div>
+        <div class="hero-bottom">
+          <div class="hero-meta"><span>主推作品</span><strong id="hero-number">01 / 03</strong></div>
+          <div class="slide-controls" id="slide-controls" aria-label="切换主推作品"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell library" id="works">
+      <div class="section-heading">
+        <div><p class="kicker muted" lang="en">SELECTED WORKS</p><h2>精选作品</h2></div>
+        <div class="filters" id="filters" aria-label="按题材筛选"></div>
+      </div>
+      <div class="work-grid" id="work-grid"></div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="shell about-inner">
+        <div><p class="kicker muted" lang="en">ABOUT</p><h2>关于序格</h2></div>
+        <p>序格放映室是一个 AI 漫剧作品集。从故事构思、世界观和角色设定，到分镜与视觉开发，每部作品都在探索一种不同的叙事方式。</p>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>序格放映室</a>
+    <small>AI 漫剧 · 概念样片</small>
+    <a href="#top">返回顶部</a>
+  </footer>
+
+  <dialog id="work-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-top"><span class="kicker muted">作品详情</span><button class="close" type="button" aria-label="关闭详情" autofocus>×</button></div>
+    <div class="dialog-media"></div>
+    <div class="dialog-copy">
+      <p class="kicker muted dialog-meta"></p>
+      <h2 id="dialog-title"></h2>
+      <p class="dialog-description"></p>
+      <p class="dialog-note"></p>
+    </div>
+  </dialog>
+</body>
+</html>
